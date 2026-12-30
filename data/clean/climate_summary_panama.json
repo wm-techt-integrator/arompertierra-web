@@ -1,0 +1,21 @@
+{
+  "source": "NASA POWER (pendiente de ejecución en CI)",
+  "updated": "2026-12-29",
+  "zones": [
+    {
+      "name": "Arco Seco / Azuero",
+      "status": "seed_ready",
+      "annual_rain_mm_ref": 1250
+    },
+    {
+      "name": "Chiriqui Llanos",
+      "status": "seed_ready",
+      "annual_rain_mm_ref": 2800
+    },
+    {
+      "name": "Cuenca del Canal",
+      "status": "seed_ready",
+      "annual_rain_mm_ref": 2400
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "project": "A Romper Tierra (#AromperTierra)",
+  "founder": "William Murillo",
+  "version": "11.0",
+  "updated": "2026-12-29",
+  "years": [
+    2026,
+    2028,
+    2030,
+    2032,
+    2034,
+    2036
+  ],
+  "usa_cropland_m_ha": [
+    132.7,
+    132.2,
+    131.6,
+    131.0,
+    130.4,
+    129.8
+  ],
+  "panama_inertial_k_ha": [
+    221.5,
+    226.0,
+    230.0,
+    234.0,
+    239.0,
+    245.0
+  ],
+  "panama_arompertierra_k_ha": [
+    221.5,
+    265.0,
+    320.0,
+    385.0,
+    455.0,
+    520.0
+  ],
+  "pilot_zones_panama": [
+    {
+      "name": "Arco Seco / Azuero",
+      "lat": 7.95,
+      "lon": -80.42
+    },
+    {
+      "name": "Chiriqui Llanos",
+      "lat": 8.43,
+      "lon": -82.43
+    },
+    {
+      "name": "Cuenca del Canal",
+      "lat": 9.12,
+      "lon": -79.7
+    }
+  ]
+}
